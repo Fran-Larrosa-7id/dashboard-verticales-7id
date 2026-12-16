@@ -1,0 +1,25 @@
+# Vertical Intelligence Studio · hosting estático (Apache)
+DirectoryIndex index.html
+Options -Indexes
+
+AddType text/javascript .js .mjs
+AddType application/json .json
+AddType font/woff2 .woff2
+AddType application/zip .zip
+AddType text/markdown .md
+AddDefaultCharset utf-8
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Robots-Tag "noindex, nofollow"
+  Header set Referrer-Policy "same-origin"
+  <FilesMatch "\.(json|zip|md)$">
+    Header set Cache-Control "no-store"
+  </FilesMatch>
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+# Acceso: proteger este directorio con usuario y contraseña desde el panel del hosting
+# (Ferozo: "Directorios protegidos"). El panel agrega aquí las líneas AuthType/AuthUserFile.

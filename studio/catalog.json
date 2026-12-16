@@ -1,0 +1,37 @@
+{
+  "schema": "studio-catalog-2",
+  "note": "Catálogo de mercados. Agregar un mercado o una revisión = agregar una entrada; el código no cambia. Fuentes: {\"zip\": ruta, \"sha256\": huella} o {\"base\": carpeta con los JSON descomprimidos}. \"commercial\": null = revisión sin análisis comercial. Las revisiones van de la más reciente a la más antigua.",
+  "company_url": "",
+  "markets": [
+    {
+      "id": "VI-002",
+      "label": "Salud",
+      "highlights": {
+        "partition": {
+          "title": "Cobertura de salud declarada",
+          "total": "M-COB-UNI",
+          "parts": ["M-COB-SOC", "M-COB-EST", "M-COB-SIN"],
+          "evidence": "E-COB",
+          "note": "Incluye PAMI dentro de obra social o prepaga. No representa clientes de software ni población actual."
+        }
+      },
+      "revisions": [
+        {
+          "id": "REV-VI-002-a34a6b68c11ffef5e4ef",
+          "label": "Entrega definitiva",
+          "research": {
+            "zip": "../03-datos-reales/VI-002-Salud-Tandil-Entrega-Definitiva.zip",
+            "sha256": "d317e71ac6a94e0ed89328a900a7b0b11d43a3536792da49fa239ff9b1f33dd7"
+          },
+          "commercial": {
+            "zip": "../03-datos-reales/VI-002-Salud-Iteracion-Comercial-05-Interna(1).zip",
+            "sha256": "7c3cac7391a380ab98acab5622154d07d7de151b0e274e981c6c9406a91b147a"
+          },
+          "attachments": [
+            { "label": "Acta de cierre documental interno", "kind": "Gobierno", "path": "../03-datos-reales/Acta-de-Cierre-Documental-VI-002-r000006.md" }
+          ]
+        }
+      ]
+    }
+  ]
+}

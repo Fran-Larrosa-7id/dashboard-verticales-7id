@@ -1,0 +1,19 @@
+[
+  {
+    "illustration": "hospital",
+    "research": {
+      "zip": "VI-002-Salud-Tandil-Entrega-Definitiva.zip",
+      "sha256": "d317e71ac6a94e0ed89328a900a7b0b11d43a3536792da49fa239ff9b1f33dd7"
+    },
+    "commercial": {
+      "zip": "VI-002-Salud-Iteracion-Comercial-05-Interna(1).zip",
+      "sha256": "7c3cac7391a380ab98acab5622154d07d7de151b0e274e981c6c9406a91b147a",
+      "minutes": {
+        "name": "Acta-de-Cierre-Documental-VI-002-r000006.md",
+        "sha256": "8cafe1dcc6f0afcea22b400ebb24e47c8baf18af6a02c0424962391034949e32",
+        "analysis": "CA-a345df01eb5e",
+        "revision": "r000006"
+      }
+    }
+  }
+]

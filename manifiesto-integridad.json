@@ -1,0 +1,27 @@
+[
+  {
+    "archivo": "01-prototipo/Vertical_Intelligence_Studio_Prototipo.html",
+    "bytes": 4954486,
+    "sha256": "9a657b135c8a7df0eeb37f21f953c63923f18f54ce551a82de45cc56252a1e88"
+  },
+  {
+    "archivo": "02-guia-tecnica/Vertical_Intelligence_Studio_Guia_Frontend.md",
+    "bytes": 19570,
+    "sha256": "3552a4531e221fca3ecce1f22169a9bc9a4206aa850299463dfacd1e9e8c21e8"
+  },
+  {
+    "archivo": "03-datos-reales/VI-002-Salud-Tandil-Entrega-Definitiva.zip",
+    "bytes": 2457731,
+    "sha256": "d317e71ac6a94e0ed89328a900a7b0b11d43a3536792da49fa239ff9b1f33dd7"
+  },
+  {
+    "archivo": "03-datos-reales/VI-002-Salud-Iteracion-Comercial-05-Interna(1).zip",
+    "bytes": 578135,
+    "sha256": "7c3cac7391a380ab98acab5622154d07d7de151b0e274e981c6c9406a91b147a"
+  },
+  {
+    "archivo": "03-datos-reales/Acta-de-Cierre-Documental-VI-002-r000006.md",
+    "bytes": 3859,
+    "sha256": "8cafe1dcc6f0afcea22b400ebb24e47c8baf18af6a02c0424962391034949e32"
+  }
+]
